@@ -1,132 +1,49 @@
-Skip to content
-PS.PALANICONTROLS ENGINEERING
-ProjectsExpertiseExperienceContact ↗
-CONTROLS ENGINEERING / ROBOTICS
+<!DOCTYPE html>
 
-Palanivel Sathiya Moorthy
-Senior Controls Engineer
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Palanivel Sathiya Moorthy — senior controls engineer, industrial automation and robotics portfolio." name="description"/>
+<title>Palani | Controls &amp; Robotics Engineering</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="container nav">
+<a class="brand" href="#home"><span class="monogram">PS<span>.</span></span><span>PALANI<span class="brand-sub">CONTROLS ENGINEERING</span></span></a>
+<nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#skills">Expertise</a><a href="#experience">Experience</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+</div>
+</header>
+<main id="main">
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div class="hero-copy"><p class="eyebrow">CONTROLS ENGINEERING / ROBOTICS</p><h1>Palanivel Sathiya Moorthy</h1><p class="hero-role">Senior Controls Engineer</p><p class="lead">13+ years in industrial automation, with experience in PLC/SCADA development, motion control, system integration and commissioning. My current robotics work focuses on ROS 2, robot kinematics and perception.</p><div class="actions"><a class="button primary" href="#projects">View projects ↓</a><a class="button secondary" href="https://github.com/PalanivelSM" rel="noopener noreferrer" target="_blank">GitHub ↗</a></div></div>
+<div class="hero-panel"><p class="eyebrow">CURRENT PERSONAL PROJECT</p><h2 class="panel-title">ROS 2 mobile robot</h2><p class="panel-copy">Python node for simulated robot motion. Velocity commands update the robot state; odometry reports the estimated pose.</p><div aria-label="ROS 2 communication architecture" class="node-flow"><div><small>SUBSCRIBES</small><code>/cmd_vel</code><span>geometry_msgs/Twist</span></div><b aria-hidden="true">↓</b><div class="node-core"><small>PYTHON NODE</small><code>fake_robot</code><span>Position and heading updates</span></div><b aria-hidden="true">↓</b><div><small>PUBLISHES</small><code>/odom</code><span>nav_msgs/Odometry</span></div></div><p class="panel-note">Architecture overview · simulated robot, not hardware results</p><a class="text-link panel-link" href="https://github.com/PalanivelSM/ros2-autonomous-mobile-robot" rel="noopener noreferrer" target="_blank">View project repository ↗</a></div>
+</div>
+<div class="container metrics"><div><strong>13<span>+</span></strong><small>Years of engineering experience</small></div><div><strong>PLC / SCADA</strong><small>Controls &amp; system integration</small></div><div><strong>ROS 2 / Python</strong><small>Robotics development</small></div><div><strong>WPI</strong><small>Graduate studies in robotics</small></div></div>
+</section>
+<section class="section" id="projects">
+<div class="container">
+<div class="section-heading"><div><p class="eyebrow">PORTFOLIO</p><h2>Selected technical projects</h2></div><p>Personal development and graduate coursework. Each project describes my own contribution.</p></div>
+<div class="projects">
+<article class="project featured">
 
-13+ years in industrial automation, with experience in PLC/SCADA development, motion control, system integration and commissioning. My current robotics work focuses on ROS 2, robot kinematics and perception.
+<div class="project-body"><div class="project-meta"><span>PERSONAL PROJECT</span><span class="status">IN DEVELOPMENT</span></div><h3>ROS 2 Mobile Robot Controller</h3><p>Developing a simulated mobile robot controller in Python to practice ROS 2 communication and robot motion.</p><div class="detail"><b>Implementation</b><ul><li>Subscribe to velocity commands on <code>/cmd_vel</code>.</li><li>Update robot position and heading.</li><li>Publish simulated odometry on <code>/odom</code>.</li></ul><b>Progress</b><span>Basic publisher/subscriber communication tested. Navigation and hardware validation are not complete.</span></div><div class="tags"><span>ROS 2 Jazzy</span><span>Python</span><span>rclpy</span></div><a class="text-link project-link" href="https://github.com/PalanivelSM/ros2-autonomous-mobile-robot" rel="noopener noreferrer" target="_blank">View repository ↗</a></div>
+</article>
+<article class="project"><div class="project-body"><div class="project-meta"><span>GRADUATE COURSEWORK</span></div><h3>Parallel Robot Kinematics</h3><p>Implemented forward and inverse kinematics for a parallel robot with prismatic legs.</p><div class="detail"><b>My contribution</b><ul><li>Model the geometry of the robot mechanism.</li><li>Calculate joint displacement and end-effector pose using kinematic relationships.</li><li>Implement the calculations in MATLAB.</li></ul></div><div class="tags"><span>MATLAB</span><span>IK / FK</span><span>Coordinate frames</span></div></div></article>
+<article class="project"><div class="project-body"><div class="project-meta"><span>TEAM GRADUATE PROJECT</span></div><h3>Gait and Locomotion Stability</h3><p>Studied locomotion and static stability for a multi-legged robot as part of a team project.</p><div class="detail"><b>My contribution</b><ul><li>Analyze gait sequences and support patterns.</li><li>Study support polygons and center-of-mass relationships.</li><li>Discuss stability assumptions, including no-slip contact.</li></ul></div><div class="tags"><span>Gait analysis</span><span>Static stability</span><span>GitLab</span></div></div></article>
+<article class="project compact"><div class="project-body"><div class="project-meta"><span>GRADUATE COURSEWORK</span></div><h3>Computer Vision</h3><p>Implemented classical image-processing and feature-extraction methods, including SIFT, Harris corner detection and Hough transforms.</p><div class="tags"><span>Python</span><span>OpenCV</span><span>Feature detection</span></div></div></article>
+<article class="project compact"><div class="project-body"><div class="project-meta"><span>GRADUATE COURSEWORK</span></div><h3>Handwritten Digit Classification</h3><p>Built a convolutional neural network for the MNIST dataset and studied image classification and model evaluation.</p><div class="tags"><span>Python</span><span>CNN</span><span>Machine learning</span></div></div></article>
+<article class="project compact more"><div class="project-body"><div class="project-meta"><span>CODE AND COURSEWORK</span></div><h3>Additional repositories</h3><p>Browse my robotics coursework and ongoing software development.</p><a class="text-link project-link" href="https://github.com/PalanivelSM?tab=repositories" rel="noopener noreferrer" target="_blank">Browse GitHub repositories ↗</a></div></article>
+</div>
 
-View projects ↓GitHub ↗
-CURRENT PERSONAL PROJECT
-
-ROS 2 mobile robot
-Python node for simulated robot motion. Velocity commands update the robot state; odometry reports the estimated pose.
-
-SUBSCRIBES/cmd_velgeometry_msgs/Twist
-↓
-PYTHON NODEfake_robotPosition and heading updates
-↓
-PUBLISHES/odomnav_msgs/Odometry
-Architecture overview · simulated robot, not hardware results
-
-View project repository ↗
-13+Years of engineering experience
-PLC / SCADAControls & system integration
-ROS 2 / PythonRobotics development
-WPIGraduate studies in robotics
-PORTFOLIO
-
-Selected technical projects
-Personal development and graduate coursework. Each project describes my own contribution.
-
-PERSONAL PROJECTIN DEVELOPMENT
-ROS 2 Mobile Robot Controller
-Developing a simulated mobile robot controller in Python to practice ROS 2 communication and robot motion.
-
-Implementation
-Subscribe to velocity commands on /cmd_vel.
-Update robot position and heading.
-Publish simulated odometry on /odom.
-ProgressBasic publisher/subscriber communication tested. Navigation and hardware validation are not complete.
-ROS 2 JazzyPythonrclpy
-View repository ↗
-GRADUATE COURSEWORK
-Parallel Robot Kinematics
-Implemented forward and inverse kinematics for a parallel robot with prismatic legs.
-
-My contribution
-Model the geometry of the robot mechanism.
-Calculate joint displacement and end-effector pose using kinematic relationships.
-Implement the calculations in MATLAB.
-MATLABIK / FKCoordinate frames
-TEAM GRADUATE PROJECT
-Gait and Locomotion Stability
-Studied locomotion and static stability for a multi-legged robot as part of a team project.
-
-My contribution
-Analyze gait sequences and support patterns.
-Study support polygons and center-of-mass relationships.
-Discuss stability assumptions, including no-slip contact.
-Gait analysisStatic stabilityGitLab
-GRADUATE COURSEWORK
-Computer Vision
-Implemented classical image-processing and feature-extraction methods, including SIFT, Harris corner detection and Hough transforms.
-
-PythonOpenCVFeature detection
-GRADUATE COURSEWORK
-Handwritten Digit Classification
-Built a convolutional neural network for the MNIST dataset and studied image classification and model evaluation.
-
-PythonCNNMachine learning
-CODE AND COURSEWORK
-Additional repositories
-Browse my robotics coursework and ongoing software development.
-
-Browse GitHub repositories ↗
-02 / TECHNICAL EXPERTISE
-
-Technical skills
-Industrial engineering experience complemented by graduate robotics projects and hands-on software development.
-
-01
-Industrial controls
-Siemens S7 / TIA Portal
-PLC logic and sequence control
-SCADA / HMI · WinCC / InTouch
-Motion control and safety systems
-PROFINET and industrial networks
-02
-Robotics
-ROS 2 nodes and topic communication
-Forward and inverse kinematics
-Robot motion and odometry
-Gait and stability analysis
-MATLAB modeling
-03
-Software & integration
-Python · Git / GitHub
-Computer vision and machine learning
-System emulation and validation
-FAT / SAT and commissioning
-Cross-functional technical coordination
-03 / PROFESSIONAL BACKGROUND
-
-Experience and education
-INDUSTRIAL AUTOMATION
-
-Senior Controls Engineer
-BEUMER Group
-
-Develop and integrate industrial control systems, supporting reliable operation across software development, system testing and commissioning.
-
-Controls architecture, PLC/SCADA and motion control.
-Industrial communication and subsystem integration.
-Emulation, functional testing, FAT/SAT and commissioning support.
-Technical troubleshooting and engineering coordination.
-GRADUATE EDUCATION
-
-Graduate studies in Robotics Engineering
-Worcester Polytechnic Institute
-
-Graduate studies in robotics, including robot kinematics, locomotion, perception and machine learning.
-
-RoboticsAI / MLComputer vision
-04 / GET IN TOUCH
-
-Contact
-For robotics and controls engineering opportunities, contact me by email or LinkedIn.
-
-Email me ↗LinkedIn ↗GitHub ↗
-© 2026 Palanivel Sathiya MoorthyBack to top ↑
+</div>
+</section>
+<section class="section alternate" id="skills"><div class="container"><div class="section-heading"><div><p class="eyebrow">02 / TECHNICAL EXPERTISE</p><h2>Technical skills</h2></div><p>Industrial engineering experience complemented by graduate robotics projects and hands-on software development.</p></div><div class="skills"><article><span class="skill-num">01</span><h3>Industrial controls</h3><ul><li>Siemens S7 / TIA Portal</li><li>PLC logic and sequence control</li><li>SCADA / HMI · WinCC / InTouch</li><li>Motion control and safety systems</li><li>PROFINET and industrial networks</li></ul></article><article><span class="skill-num">02</span><h3>Robotics</h3><ul><li>ROS 2 nodes and topic communication</li><li>Forward and inverse kinematics</li><li>Robot motion and odometry</li><li>Gait and stability analysis</li><li>MATLAB modeling</li></ul></article><article><span class="skill-num">03</span><h3>Software &amp; integration</h3><ul><li>Python · Git / GitHub</li><li>Computer vision and machine learning</li><li>System emulation and validation</li><li>FAT / SAT and commissioning</li><li>Cross-functional technical coordination</li></ul></article></div></div></section>
+<section class="section" id="experience"><div class="container"><div class="section-heading"><div><p class="eyebrow">03 / PROFESSIONAL BACKGROUND</p><h2>Experience and education</h2></div></div><div class="experience-grid"><article class="experience"><p class="eyebrow">INDUSTRIAL AUTOMATION</p><h3>Senior Controls Engineer</h3><p class="company">BEUMER Group</p><p>Develop and integrate industrial control systems, supporting reliable operation across software development, system testing and commissioning.</p><ul><li>Controls architecture, PLC/SCADA and motion control.</li><li>Industrial communication and subsystem integration.</li><li>Emulation, functional testing, FAT/SAT and commissioning support.</li><li>Technical troubleshooting and engineering coordination.</li></ul></article><article class="experience education"><p class="eyebrow">GRADUATE EDUCATION</p><h3>Graduate studies in Robotics Engineering</h3><p class="company">Worcester Polytechnic Institute</p><p>Graduate studies in robotics, including robot kinematics, locomotion, perception and machine learning.</p><div class="tags"><span>Robotics</span><span>AI / ML</span><span>Computer vision</span></div></article></div></div></section>
+<section class="contact" id="contact"><div class="container contact-grid"><div><p class="eyebrow">04 / GET IN TOUCH</p><h2>Contact</h2><p>For robotics and controls engineering opportunities, contact me by email or LinkedIn.</p></div><div class="contact-links"><a href="mailto:Palanivel.sathiyamoorthy@gmail.com">Email me <span>↗</span></a><a href="https://www.linkedin.com/in/palanivelsathiyamoorthy/" rel="noopener noreferrer" target="_blank">LinkedIn <span>↗</span></a><a href="https://github.com/PalanivelSM/" rel="noopener noreferrer" target="_blank">GitHub <span>↗</span></a></div></div></section>
+</main>
+<footer><div class="container footer"><span>© 2026 Palanivel Sathiya Moorthy</span><a href="#home">Back to top ↑</a></div></footer>
+</body></html>
